@@ -1,37 +1,37 @@
-# NovaMart Retail Sales & Inventory Analysis
+# CareBridge Hospital Outpatient Performance Analysis
 
 ## Business objective
 
-Evaluate retail sales, profitability, customer purchasing patterns, and inventory to identify where management should investigate margins and stock records.
+Identify which outpatient departments may benefit from a closer review of waiting times, missed appointments, and patient satisfaction.
 
 ## Data and tools
 
-I analyzed 30 retail orders and related product, customer, store, sales representative, and inventory records using Excel, Power Query, PivotTables, and descriptive statistics.
+I analyzed **120 appointment records** in a synthetic dataset covering July to September 2026. I used Excel, Power Query, PivotTables, and an Excel dashboard.
 
 ## How I worked
 
-1. Cleaned and combined the retail data in Power Query. Checked order IDs for duplicates and confirmed 30 unique orders in the final data.
-2. Recorded data quality issues, including nine negative stock balances that require verification.
-3. Built PivotTables and an interactive Excel dashboard to compare performance by product, region, store, and sales representative and to explore customer and inventory trends.
+1. Removed three exact duplicate records and trimmed extra spaces from department names.
+2. Retained expected blanks for missed or cancelled visits and verified waiting-time calculations for all 95 attended appointments.
+3. Built PivotTables and dashboard visuals to compare attendance, waits, no-shows, and satisfaction. The no-show rate uses non-cancelled bookings as its denominator.
 
 ## Key findings
 
-- NovaMart recorded **₦423,375 in sales** and **₦90,875 in profit** across 30 orders, for an overall **21.46% profit margin**.
-- Products P019 and P007 generated ₦36,000 and ₦32,000 in sales, respectively. Both had a **12.5% profit margin**, below the overall margin.
-- Nine products had negative recorded stock balances. Their physical stock levels require verification.
+- General Medicine had the most attended appointments (**31**) and the longest average wait (**50.81 minutes**). Across all departments, **47 of 95** attended appointments waited over 30 minutes (**49.47%**).
+- Dental had the highest no-show rate (**28.57%**), with 6 missed appointments out of 21 non-cancelled bookings.
+- General Medicine had the lowest average satisfaction score (**3.50 out of 5**), based on 28 responses from 31 attended appointments.
 
 ## Recommendations
 
-- Review the pricing, costs, and discounts for P019 and P007 to identify opportunities to improve margins.
-- Verify physical quantities against inventory records before placing reorders based on negative balances.
+- Review General Medicine’s scheduling, arrival patterns, and consultation workflow. Track waiting times and satisfaction after any changes.
+- Investigate why Dental patients miss appointments. Pilot reminders and easier rescheduling, then measure attendance.
 
 ## Limitations
 
-The inventory data represents one warehouse. Historical stockouts and demand data were unavailable, so the analysis could not establish stockout frequency or confirm overstocking.
+The dataset is synthetic and covers three months. It excludes staffing levels, consultation durations, and reasons for missed appointments. Satisfaction findings reflect 85 responses out of 95 attended visits.
 
 ## Project files
 
-- [Original project workbook](novamart-raw-data.xlsx)
-- [Final Excel workbook with cleaned data, analysis, and dashboard](novamart-excel-analysis.xlsx)
+- [Raw appointment data](carebridge-raw-data.xlsx)
+- [Final Excel workbook with cleaned data, analysis, and dashboard](carebridge-excel-analysis.xlsx)
 
 Download the final workbook and open the **Dashboard** sheet in Excel to explore the results.
