@@ -1,0 +1,37 @@
+# NovaMart Retail Sales & Inventory Analysis
+
+## Business objective
+
+Evaluate retail sales, profitability, customer purchasing patterns, and inventory to identify where management should investigate margins and stock records.
+
+## Data and tools
+
+I analyzed 30 retail orders and related product, customer, store, sales representative, and inventory records using Excel, Power Query, PivotTables, and descriptive statistics.
+
+## How I worked
+
+1. Cleaned and combined the retail data in Power Query. Checked order IDs for duplicates and confirmed 30 unique orders in the final data.
+2. Recorded data quality issues, including nine negative stock balances that require verification.
+3. Built PivotTables and an interactive Excel dashboard to compare performance by product, region, store, and sales representative and to explore customer and inventory trends.
+
+## Key findings
+
+- NovaMart recorded **₦423,375 in sales** and **₦90,875 in profit** across 30 orders, for an overall **21.46% profit margin**.
+- Products P019 and P007 generated ₦36,000 and ₦32,000 in sales, respectively. Both had a **12.5% profit margin**, below the overall margin.
+- Nine products had negative recorded stock balances. Their physical stock levels require verification.
+
+## Recommendations
+
+- Review the pricing, costs, and discounts for P019 and P007 to identify opportunities to improve margins.
+- Verify physical quantities against inventory records before placing reorders based on negative balances.
+
+## Limitations
+
+The inventory data represents one warehouse. Historical stockouts and demand data were unavailable, so the analysis could not establish stockout frequency or confirm overstocking.
+
+## Project files
+
+- [Original project workbook](novamart-raw-data.xlsx)
+- [Final Excel workbook with cleaned data, analysis, and dashboard](novamart-excel-analysis.xlsx)
+
+Download the final workbook and open the **Dashboard** sheet in Excel to explore the results.
